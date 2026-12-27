@@ -6,11 +6,12 @@ toolchain go1.27.5
 
 require (
 	github.com/flopp/go-parkrunparser v0.0.3
-	github.com/jedib0t/go-pretty/v6 v6.8.3
+	github.com/jedib0t/go-pretty/v6 v6.10.0
 )
 
 require (
-	github.com/mattn/go-runewidth v0.0.16 // indirect
+	github.com/clipperhouse/uax29/v2 v2.2.0 // indirect
+	github.com/mattn/go-runewidth v0.0.25 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.30.0 // indirect
 	golang.org/x/text v0.22.0 // indirect
